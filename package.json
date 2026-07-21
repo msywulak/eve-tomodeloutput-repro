@@ -1,0 +1,21 @@
+{
+  "name": "eve-tomodeloutput-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal repro: eve dynamic session tools lose their toModelOutput hook on replayed durable steps, so the model receives the raw tool output.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "eve dev",
+    "repro": "node scripts/repro.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/provider": "^4.0.3",
+    "ai": "^7.0.34",
+    "eve": "0.27.0",
+    "zod": "^4.4.3"
+  }
+}
